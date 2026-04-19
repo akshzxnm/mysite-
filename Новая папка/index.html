@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Css and HTML</title>
+
+    <style>
+        body {
+            background: linear-gradient(to right, #4facfe, #00f2fe);
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+            padding: 50px;
+        }
+
+        .container {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 20px;
+            border-radius: 15px;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        h1 {
+            font-size: 36px;
+        }
+
+        h3 {
+            color: yellow;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        .highlight {
+            color: #ffeb3b;
+            font-weight: bold;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 10px;
+            background-color: #ff9800;
+            color: white;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #e68900;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Мой первый сайт</h1>
+
+    <p>Всем привет! Этот сайт был сделан в VS Code.</p>
+
+    <p>На этом сайте есть <span class="highlight">CSS</span>, и это можно сказать мой первый полноценный сайт за все мои <h3>15 лет</h3>.</p>
+
+    <button onclick="alert('Спасибо, что зашел! 😊')">Нажми меня</button>
+</div>
+
+</body>
+</html>
